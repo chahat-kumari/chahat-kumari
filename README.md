@@ -14,6 +14,7 @@ Exploring Machine Learning & Deep Learning | Open to Collaboration
 <p align="left">
   
   [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:deepvisionarylab@gmail.com)
+  <p align="left"> <img src="https://komarev.com/ghpvc/?username=chahat-kumari&label=Profile%20views&color=8905e1&style=flat" alt="chahat-kumari" /> </p>
 
 
 # 💻 Tech Stack:
@@ -21,9 +22,23 @@ Exploring Machine Learning & Deep Learning | Open to Collaboration
 
 
 # 📊 GitHub Stats:
+</div><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
 ![](https://github-readme-stats.vercel.app/api?username=chahat-kumari&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=chahat-kumari&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=chahat-kumari&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chahat-kumari)](https://github.com/anuraghazra/github-readme-stats)
+
+
+<div align="left">
+<a href="https://github.com/chahat-kumari">
+<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahat-kumari&theme=dark" height="180em" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chahat-kumari&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
+</div>
+
+# <b>Top Repositories</b>
+
+<div width="100%" align="center"><a href="https://github.com/chahat-kumari/ml-internship-2026" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=chahat-kumari&repo=ml-internship-2026&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+
 ---
 [![](https://visitcount.itsvg.in/api?id=chahat-kumari&icon=0&color=0)](https://visitcount.itsvg.in)
 
